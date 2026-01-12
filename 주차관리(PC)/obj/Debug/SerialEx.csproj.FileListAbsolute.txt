@@ -1,0 +1,22 @@
+C:\Users\HighTech\source\repos\SerialEx\bin\Debug\SerialEx.exe.config
+C:\Users\HighTech\source\repos\SerialEx\bin\Debug\SerialEx.exe
+C:\Users\HighTech\source\repos\SerialEx\bin\Debug\SerialEx.pdb
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.csproj.AssemblyReference.cache
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.Properties.Resources.resources
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.csproj.GenerateResource.cache
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.csproj.CoreCompileInputs.cache
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.exe
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.pdb
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.exe.config
+C:\Users\HighTech\source\repos\SerialEx\obj\Debug\SerialEx.Form1.resources
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\bin\Debug\SerialEx.exe.config
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\bin\Debug\SerialEx.exe
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\bin\Debug\SerialEx.pdb
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.csproj.AssemblyReference.cache
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.exe.config
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.Form1.resources
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.Properties.Resources.resources
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.csproj.GenerateResource.cache
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.csproj.CoreCompileInputs.cache
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.exe
+C:\Users\승욱이\OneDrive\바탕 화면\SerialEx\obj\Debug\SerialEx.pdb
